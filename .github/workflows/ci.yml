@@ -20,7 +20,7 @@ jobs:
           node --test tests/*.test.ts
       - name: Demonstração determinística
         run: ./bin/ara665 demo
-      - name: Conversa de exemplo (escalona: código 2)
+      - name: "Conversa de exemplo (escalona: código 2)"
         run: ./bin/ara665 atender exemplo/conversa.json || test $? -eq 2
       - name: Gráfico determinístico
         run: |
