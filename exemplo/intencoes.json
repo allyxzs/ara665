@@ -1,0 +1,22 @@
+{
+  "limiarConfianca": 0.55,
+  "falhasParaEscalar": 2,
+  "intencoes": [
+    {
+      "id": "wifi",
+      "nome": "Wi-Fi da loja",
+      "gatilhos": [
+        { "texto": "senha do wifi", "peso": 4 },
+        { "texto": "wifi", "peso": 3 }
+      ],
+      "resposta": "O Wi-Fi da loja é aberto para clientes; a senha do dia fica no quadro ao lado do balcão."
+    },
+    {
+      "id": "humano",
+      "nome": "Falar com humano",
+      "gatilhos": [{ "texto": "falar com humano", "peso": 5 }],
+      "resposta": "Claro — chamando uma pessoa agora.",
+      "escalaSempre": true
+    }
+  ]
+}
